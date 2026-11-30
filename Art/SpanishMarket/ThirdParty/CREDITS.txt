@@ -1,0 +1,37 @@
+SpanishMarket – third-party asset credits (no original assets were made for this scene)
+
+Kenney (www.kenney.nl) – Creative Commons CC0 1.0 (public domain; credit appreciated, not required)
+  Fantasy Town Kit – https://kenney.nl/assets/fantasy-town-kit  (buildings: walls, windows, doors, balconies, flat roofs; road tiles; stalls; carts; stools/benches; lanterns; fountain; trees)
+  Food Kit         – https://kenney.nl/assets/food-kit          (all produce, bread, ham, cheese, fish, wine, oil, sweets, pottery, wooden barrels)
+  Nature Kit       – https://kenney.nl/assets/nature-kit        (flowers, clay pots, small plants)
+  Survival Kit     – https://kenney.nl/assets/survival-kit      (crates, buckets)
+
+Poly Haven (polyhaven.com) – CC0
+  Kloofendal 48d Partly Cloudy (Pure Sky) HDRI – https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky  (sky / lighting)
+
+Poly Haven (polyhaven.com) – CC0 textures (2K, colour + roughness + normal)
+  White Stucco 02 (house walls)          – https://polyhaven.com/a/white_stucco_02
+  Yellow Plaster (ochre houses)          – https://polyhaven.com/a/yellow_plaster
+  Red Plaster Weathered (terracotta houses) – https://polyhaven.com/a/red_plaster_weathered
+  Clay Roof Tiles 02 (roofs)             – https://polyhaven.com/a/clay_roof_tiles_02
+  Cobblestone Square (plaza ground)      – https://polyhaven.com/a/cobblestone_square
+  Weathered Brown Planks (stalls, carts, benches, shutters, doors, window frames) – https://polyhaven.com/a/weathered_brown_planks
+  Sandstone Blocks 08 (fountain)         – https://polyhaven.com/a/sandstone_blocks_08
+  Palm Tree Bark (palm trunks)           – https://polyhaven.com/a/palm_tree_bark
+  Bark Brown 02 (orange-tree and corner-tree trunks) – https://polyhaven.com/a/bark_brown_02
+
+ambientCG (ambientcg.com) – CC0
+  Moss 002 (tree and palm leaves) – https://ambientcg.com/view?id=Moss002
+  Painted Plaster 001 (red houses)    – https://ambientcg.com/view?id=PaintedPlaster001
+  Painted Plaster 002 (blue houses)   – https://ambientcg.com/view?id=PaintedPlaster002
+  Painted Plaster 003 (green houses)  – https://ambientcg.com/view?id=PaintedPlaster003
+  Painted Plaster 004 (yellow houses) – https://ambientcg.com/view?id=PaintedPlaster004
+  Painted Plaster 005 (marigold houses) – https://ambientcg.com/view?id=PaintedPlaster005
+
+Wikimedia Commons – CC BY-SA 4.0 (attribution + share-alike REQUIRED)
+  "Plantilla de papel picado" by ProtoplasmaKid – https://commons.wikimedia.org/wiki/File:Plantilla_de_papel_picado.svg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+  Changes made: converted from SVG to a 1024px transparent PNG; recoloured per flag (pink, orange, yellow, green, blue, purple, red, teal).
+  The modified image (ThirdParty/WikimediaCommons/Plantilla_de_papel_picado_1024.png) is shared under the same CC BY-SA 4.0 license.
+
+https://creativecommons.org/publicdomain/zero/1.0/
