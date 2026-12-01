@@ -44,4 +44,11 @@ public class MenuTests
         Assert.IsTrue(EditorBuildSettings.scenes.Any(
             s => s.enabled && s.path.EndsWith("/" + SceneNames.Cafe + ".unity")));
     }
+
+    [Test]
+    public void BuildSettings_IncludesTrainStation()
+    {
+        Assert.IsTrue(EditorBuildSettings.scenes.Any(
+            s => s.enabled && s.path.EndsWith("/" + SceneNames.TrainStation + ".unity")));
+    }
 }
