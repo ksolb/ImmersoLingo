@@ -1,0 +1,47 @@
+{
+ "white_stucco_02": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\white_stucco_02_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\white_stucco_02_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\white_stucco_02_rough_2k.jpg"
+ },
+ "red_plaster_weathered": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\red_plaster_weathered_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\red_plaster_weathered_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\red_plaster_weathered_rough_2k.jpg"
+ },
+ "clay_roof_tiles_02": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\clay_roof_tiles_02_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\clay_roof_tiles_02_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\clay_roof_tiles_02_rough_2k.jpg"
+ },
+ "cobblestone_square": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\cobblestone_square_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\cobblestone_square_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\cobblestone_square_rough_2k.jpg"
+ },
+ "weathered_brown_planks": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\weathered_brown_planks_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\weathered_brown_planks_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\weathered_brown_planks_rough_2k.jpg"
+ },
+ "sandstone_blocks_08": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\sandstone_blocks_08_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\sandstone_blocks_08_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\sandstone_blocks_08_rough_2k.jpg"
+ },
+ "yellow_plaster": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\yellow_plaster_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\yellow_plaster_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\yellow_plaster_rough_2k.jpg"
+ },
+ "palm_tree_bark": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\palm_tree_bark_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\palm_tree_bark_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\palm_tree_bark_rough_2k.jpg"
+ },
+ "bark_brown_02": {
+  "Diffuse": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\bark_brown_02_diff_2k.jpg",
+  "nor_gl": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\bark_brown_02_nor_gl_2k.jpg",
+  "Rough": "C:\\Users\\charl\\Desktop\\Unity\\ImmersoLingo\\Art\\SpanishMarket\\ThirdParty\\PolyHaven\\textures\\bark_brown_02_rough_2k.jpg"
+ }
+}
