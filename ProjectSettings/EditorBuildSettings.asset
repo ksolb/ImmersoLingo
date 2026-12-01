@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/RealScenes/CafeScene.unity
     guid: 83eb915ad817f8a49a95b69e69400ac7
   - enabled: 1
+    path: Assets/Scenes/RealScenes/TrainStation.unity
+    guid: 26940edd57b41f04695648db5105ef9d
+  - enabled: 1
     path: Assets/Scenes/RealScenes/MarketScene.unity
     guid: 7910ccea62651524da409d2673af971a
   m_configObjects:
